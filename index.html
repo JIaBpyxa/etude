@@ -2,93 +2,128 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <title>Etude: calm card games and puzzles for Android</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Etude</title>
+    <meta name="description" content="Ten calm games in one free Android app: Klondike, Spider, FreeCell, Sudoku, Mahjong, Nonograms, Word search, 2048, Minesweeper and Mosaic. Large text, no timers, plays offline, no ads during a game." />
+    <link rel="canonical" href="https://jiabpyxa.github.io/etude/" />
+    <link rel="alternate" hreflang="en" href="https://jiabpyxa.github.io/etude/" />
+    <link rel="alternate" hreflang="ru" href="https://jiabpyxa.github.io/etude/ru/" />
+    <link rel="alternate" hreflang="x-default" href="https://jiabpyxa.github.io/etude/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Etude: calm card games and puzzles for Android" />
+    <meta property="og:description" content="Ten calm games in one free Android app: Klondike, Spider, FreeCell, Sudoku, Mahjong, Nonograms, Word search, 2048, Minesweeper and Mosaic. Large text, no timers, plays offline, no ads during a game." />
+    <meta property="og:url" content="https://jiabpyxa.github.io/etude/" />
+    <meta property="og:image" content="https://jiabpyxa.github.io/etude/img/og-en.jpg" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="img/icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Lora:wght@600;700&display=swap"
-    />
-    <style>
-      :root {
-        --bg: #fbf7f0;
-        --ink: #2a2620;
-        --muted: #5e574c;
-        --accent: #b8352a;
-        --rule: #e4dccf;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #16140f;
-          --ink: #f3ede2;
-          --muted: #b9b0a2;
-          --accent: #e07a6e;
-          --rule: #3a352c;
-        }
-      }
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font:
-          1.125rem/1.6 'Golos Text',
-          system-ui,
-          sans-serif;
-      }
-      main {
-        max-width: 42rem;
-        margin: 0 auto;
-        padding: 2.5rem 1.25rem 4rem;
-      }
-      h1,
-      h2,
-      .mark {
-        font-family: Lora, Georgia, serif;
-        line-height: 1.25;
-      }
-      h1 {
-        font-size: 2rem;
-        margin: 0 0 1rem;
-      }
-      h2 {
-        font-size: 1.35rem;
-        margin: 2rem 0 0.5rem;
-      }
-      a {
-        color: var(--accent);
-      }
-      .lang {
-        margin: 0 0 2rem;
-        color: var(--muted);
-      }
-      .mark {
-        font-size: 1.25rem;
-        font-weight: 700;
-        margin-bottom: 2rem;
-      }
-      .mark span {
-        color: var(--accent);
-      }
-      hr {
-        border: 0;
-        border-top: 1px solid var(--rule);
-        margin: 3rem 0;
-      }
-    </style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&amp;family=Lora:wght@600&amp;display=swap" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Etude", "alternateName": "Этюд", "description": "Ten calm games in one free Android app: Klondike, Spider, FreeCell, Sudoku, Mahjong, Nonograms, Word search, 2048, Minesweeper and Mosaic. Large text, no timers, plays offline, no ads during a game.", "url": "https://jiabpyxa.github.io/etude/", "inLanguage": ["en", "ru"], "applicationCategory": "GameApplication", "operatingSystem": "Android 7.0+", "image": "https://jiabpyxa.github.io/etude/img/og-en.jpg", "downloadUrl": "https://play.google.com/store/apps/details?id=com.etudegames.app", "sameAs": "https://play.google.com/store/apps/details?id=com.etudegames.app", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "vorval.dev"}}</script>
   </head>
   <body>
+    <div class="hero">
+      <img src="img/hero.webp" width="2048" height="869" alt="Paper playing cards, Mahjong tiles, Sudoku squares and a magnifying glass on a pale table" fetchpriority="high" />
+      <div class="wrap">
+        <header>
+          <a class="mark" href="#top"><img src="img/icon.png" width="40" height="40" alt="" />Etude</a>
+          <a href="#games">Games</a><a href="#screens">Screens</a><a href="#questions">Questions</a>
+          <a class="lang" lang="ru" hreflang="ru" href="ru/">Русский</a>
+        </header>
+        <div class="say" id="top">
+          <h1>Ten calm card games and puzzles in one app</h1>
+          <p>Etude is for people who like to take their time. The text is large, there are no timers, and no ad ever interrupts a game.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.etudegames.app&amp;referrer=utm_source%3Detude_site">Get it on Google Play</a>
+          <p class="small">Free, for Android 7.0 and newer. In English and Russian.</p>
+        </div>
+      </div>
+    </div>
     <main>
-      <div class="mark">Etude <span>&#9670;</span> Этюд</div>
-      <p>
-        Calm card games and puzzles for Android: Klondike, Spider, FreeCell, Sudoku, Word search,
-        Mahjong and Nonograms.
-      </p>
-      <p>Спокойные пасьянсы и головоломки для Android.</p>
-      <p><a href="privacy/">Privacy policy</a> · <a href="privacy/#ru">Политика приватности</a></p>
-      <p>Contact: <a href="mailto:laurelcorkscrew@yandex.com">laurelcorkscrew@yandex.com</a></p>
+      <section id="games">
+        <div class="wrap">
+          <h2>Ten games, each at your own pace</h2>
+          <ul class="games">
+            <li style="background:#8A3550"><img src="img/game-klondike.webp" width="280" height="280" alt="" loading="lazy" /><h3>Klondike</h3><p>The classic solitaire, also called Patience, on four levels. Every deal can be won.</p></li>
+            <li style="background:#5B4B94"><img src="img/game-spider.webp" width="280" height="280" alt="" loading="lazy" /><h3>Spider</h3><p>Build suits from King down to Ace. Start with one suit, then try two or four.</p></li>
+            <li style="background:#1F6578"><img src="img/game-freecell.webp" width="280" height="280" alt="" loading="lazy" /><h3>FreeCell</h3><p>Move cards through four free cells. Every deal can be won here too.</p></li>
+            <li style="background:#3B4D94"><img src="img/game-sudoku.webp" width="280" height="280" alt="" loading="lazy" /><h3>Sudoku</h3><p>Every puzzle has exactly one solution, and there is a hint if you get stuck.</p></li>
+            <li style="background:#8E5F17"><img src="img/game-word-search.webp" width="280" height="280" alt="" loading="lazy" /><h3>Word search</h3><p>Find hidden words, in English or in Russian.</p></li>
+            <li style="background:#33694C"><img src="img/game-mahjong.webp" width="280" height="280" alt="" loading="lazy" /><h3>Mahjong</h3><p>Match pairs of free tiles and clear the board. Nine layouts, from easy to hard.</p></li>
+            <li style="background:#3A444C"><img src="img/game-nonogram.webp" width="280" height="280" alt="" loading="lazy" /><h3>Nonograms</h3><p>Number puzzles that turn into pictures. Black and white up to 25×25, colour up to 20×20.</p></li>
+            <li style="background:#964A31"><img src="img/game-2048.webp" width="280" height="280" alt="" loading="lazy" /><h3>2048</h3><p>Slide and join the tiles on a 3×3, 4×4 or 5×5 board. Three undos per game.</p></li>
+            <li style="background:#7D3C72"><img src="img/game-minesweeper.webp" width="280" height="280" alt="" loading="lazy" /><h3>Minesweeper</h3><p>Four boards, up to a 16×30 you can zoom. The first tap is always safe.</p></li>
+            <li style="background:#536528"><img src="img/game-mosaic.webp" width="280" height="280" alt="" loading="lazy" /><h3>Mosaic</h3><p>Place blocks on an 8×8 board and clear full rows and columns.</p></li>
+          </ul>
+        </div>
+      </section>
+      <section id="screens">
+        <div class="wrap">
+          <div class="bar">
+            <h2>What it looks like</h2>
+            <button type="button" id="prev" aria-label="Previous screens">←</button>
+            <button type="button" id="next" aria-label="Next screens">→</button>
+          </div>
+          <div class="shots" id="shots" tabindex="0" role="group" aria-label="What it looks like">
+            <img src="img/en-01-klondike.webp" width="540" height="960" alt="Klondike in Etude: large cards on a calm board, with big readable ranks and suits." loading="lazy" />
+            <img src="img/en-02-sudoku.webp" width="540" height="960" alt="Sudoku in Etude: a clear grid with large digits and number buttons showing how many are left." loading="lazy" />
+            <img src="img/en-03-mahjong.webp" width="540" height="960" alt="Mahjong in Etude: a calm 34-tile board, with one lifted tile ready to pair." loading="lazy" />
+            <img src="img/en-04-home.webp" width="540" height="960" alt="Etude home screen: a list of games, from Klondike and Spider to Sudoku, Word search and Mahjong." loading="lazy" />
+            <img src="img/en-05-dark-theme.webp" width="540" height="960" alt="FreeCell in Etude: the soft dark theme with large cards." loading="lazy" />
+            <img src="img/en-06-mosaic.webp" width="540" height="960" alt="Mosaic in Etude: an 8 by 8 board with one row nearly full, and a line of three blocks lifted over its gap." loading="lazy" />
+            <img src="img/en-07-nonogram.webp" width="540" height="960" alt="Nonograms in Etude: a half-solved colour grid with a picture appearing." loading="lazy" />
+            <img src="img/en-08-2048.webp" width="540" height="960" alt="2048 in Etude: numbered tiles to slide and join, with score and best score." loading="lazy" />
+          </div>
+        </div>
+      </section>
+      <section class="eve">
+        <div class="wrap">
+          <div>
+            <h2>Easy to see, easy to play</h2>
+            <dl>
+              <div><dt>Large, clear text</dt><dd>Two text sizes in the app, and it follows the font size set on your phone.</dd></div>
+              <div><dt>Drag or tap</dt><dd>Drag a card, or simply tap it and it goes where it belongs.</dd></div>
+              <div><dt>Light and dark</dt><dd>A light theme for the day and a soft dark one for the evening.</dd></div>
+              <div><dt>Your game waits</dt><dd>Leave at any time. When you come back, the game is exactly as you left it.</dd></div>
+              <div><dt>Looks you choose</dt><dd>In the Atelier you pick how cards, Mahjong tiles, 2048 tiles and Mosaic blocks look. New looks open as you play.</dd></div>
+              <div><dt>Quiet feedback</dt><dd>Soft sounds and a gentle vibration confirm your touch. You can switch either off.</dd></div>
+            </dl>
+          </div>
+          <div class="phone"><img src="img/en-evening.webp" width="640" height="1422" alt="A FreeCell game in Etude in the dark theme" loading="lazy" /></div>
+        </div>
+      </section>
+      <section id="questions">
+        <div class="wrap">
+          <h2>Questions and answers</h2>
+          <div class="faq">
+            <div><h3>Is Etude free?</h3><p>Yes. All ten games are free to play. An ad can appear between games. There are two kinds of one-time purchase: “Remove ads”, and collections of card decks and Mahjong tiles. The decks and tiles in them also open for free as you win. There is no subscription.</p></div>
+            <div><h3>Does it work without the internet?</h3><p>Yes, the games play offline. A connection is needed only for ads, purchases and statistics.</p></div>
+            <div><h3>Are there ads during a game?</h3><p>No. An ad can appear only between games. A one-time purchase removes ads for good.</p></div>
+            <div><h3>Can every solitaire deal be won?</h3><p>In Klondike, FreeCell and one-suit Spider, yes: every deal has been checked and has a solution. Spider with two or four suits is dealt at random.</p></div>
+            <div><h3>Do the puzzles need guessing?</h3><p>Sudoku has one solution, and Nonograms are solved by logic alone. Minesweeper can still ask for a guess, as the classic game does.</p></div>
+            <div><h3>Is the text easy to read?</h3><p>Etude is drawn with large text and generous buttons from the start. If you want more, choose the Large size in Settings.</p></div>
+            <div><h3>Which devices does it run on?</h3><p>Phones, tablets and foldables with Android 7.0 or newer. There is no iPhone version. Etude is not offered in the EEA, the United Kingdom or Switzerland.</p></div>
+            <div><h3>Do I need an account?</h3><p>No. Etude sends anonymous usage statistics, which you can turn off in Settings, and crash reports. Ads come from Unity and may use your phone’s advertising ID. The <a href="privacy/">privacy policy</a> has the details.</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="end">
+        <div class="wrap">
+          <div><h2>Is there a game you are missing?</h2><p>Write to us and tell us which one. <a href="mailto:laurelcorkscrew@yandex.com">laurelcorkscrew@yandex.com</a></p></div>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.etudegames.app&amp;referrer=utm_source%3Detude_site">Get it on Google Play</a>
+        </div>
+      </section>
     </main>
+    <footer>
+      <div class="wrap"><span>Made by vorval.dev</span><a href="privacy/">Privacy policy</a><a lang="ru" href="ru/">Русский</a><span>Google Play is a trademark of Google LLC.</span></div>
+    </footer>
+    <script>
+      {
+        const box = document.getElementById('shots');
+        const go = (d) => box.scrollBy({ left: d * box.clientWidth * 0.8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+        document.getElementById('prev').addEventListener('click', () => go(-1));
+        document.getElementById('next').addEventListener('click', () => go(1));
+      }
+    </script>
   </body>
 </html>
